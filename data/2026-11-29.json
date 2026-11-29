@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-29",
+ "groups": [
+  {
+   "title": "[ITmedia News] そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？　8年続いたバースデークラブ終了の理由を社長に聞いた",
+   "summary": "ゆで太郎システムは、個人情報の漏えいリスクを理由に、約4000人が登録する「バースデークラブ」の終了を決めた。8年続けた制度を廃止する理由や、個人情報を持たずに顧客との関係を築く戦略を社長に聞いた。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2611/28/2000003529/10013177/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【ふるさと納税】新ルールも解説！仕組みと始め方\"得するコツ\"から東京都の巨額減収・制度の課題まで本音で解説【オトナ経済論】",
+   "summary": "年末調整や税金のことが気になる季節。今回は、自分から動くことで税負担の軽減につながる「ふるさと納税」について分かりやすく解説します。\n全国で1,000万人以上が利用しているふるさと納税ですが、「興味はあるけれど仕組みがよく分からない」「ポー",
+   "link": "https://www.youtube.com/watch?v=lYou2caOYjs",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "card"
+   ],
+   "image": "https://i1.ytimg.com/vi/lYou2caOYjs/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "楽天 23時間取引対応を延期　12月予定の米国株【WBS】",
+   "summary": "楽天証券は、12月7日から予定していたアメリカ株の23時間取引への対応を延期すると発表しました。楽天証券は11月、外部からの不正アクセスにより、顧客の氏名や住所、証券口座の資産残高や年収などの情報が漏えいしたと発表していて、顧客に不安が広が",
+   "link": "https://www.youtube.com/watch?v=IFQr8dDwjZU",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/IFQr8dDwjZU/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
