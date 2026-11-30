@@ -1,0 +1,109 @@
+{
+ "date": "2026-11-30",
+ "groups": [
+  {
+   "title": "NHK文化センターで個人情報漏えい 121万人分か",
+   "summary": "NHK文化センターは、自社のサイトが不正アクセスを受け、講座を受講した人の名前や住所、電話番号などの個人情報が外部に漏えいしたと公表しました。およそ121万人分が漏えいしたとみられるということです。\n…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83350/20261129de83350_E0000222599_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "不正アクセスされた札幌の交通情報サービス再開　個人情報の漏洩なし",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVC92Q67VC9IIPE00BM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261109002880_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「ダークパターン」年間被害は推計3兆円規模　ネット上の意に反した誘導に気をつけて",
+   "summary": "大規模な個人情報漏洩（ろうえい）事案も相次ぐ昨今、ネット上のサービス利用には慎重さが求められる。悪意あるダークパターンの手口と、騙（だま）されない対策を専門家に聞いた。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003553/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003553/10013225/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] 楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」",
+   "summary": "楽天証券はテスト環境から顧客の個人情報約441万件とID等約1198万口座分が漏えいしたと発表した。パスワードは漏えいしていないものの、氏名や口座情報などを悪用したフィッシング詐欺への警戒が欠かせない。本記事では事件の経緯と、パスキー設定や",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news059.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止",
+   "summary": "NHK文化センターは11月29日、同社のWebサイトが不正アクセスを受け、受講者など約121万人分の氏名や住所などが漏えいしたと発表した。現在、Webサイトは公開停止している。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003549/10013222/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「日経ID」ユーザー情報539万件流出　「KARTE」への不正アクセスで",
+   "summary": "性別、生年月と、別の文字列に変換したメールアドレス・電話番号が漏えいしたという。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003539/10013200/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] PHP脆弱性“再来”で考える　個人情報の流出が止まらない「根本的原因」",
+   "summary": "2026年10月に続き同年11月もPHPに「緊急」の脆弱性が見つかり、サービスを一時停止する企業が相次いだ。AIが脆弱性を次々に見つける時代、企業は個人情報を守り切れるのか。「流出は止まらない」とみるPM歴40年の筆者は、どうすればよいと考",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news008.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2611/30/cover_news008.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
