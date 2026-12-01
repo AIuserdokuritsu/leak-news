@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-01",
+ "groups": [
+  {
+   "title": "警察が法人専用の不正アクセス相談窓口を設置",
+   "summary": "企業などからの個人情報流出が相次ぐ中、全国の警察本部に法人専用の相談・通報窓口が設置され、12月1日から運用を開始します。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261201de84012",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84012/20261201de84012_E0000227046_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "男性局員の関与が新たに判明　帯広郵便局の個人情報漏えい",
+   "summary": "",
+   "link": "https://mainichi.jp/articles/20261201/k00/00m/310/233000c",
+   "source": "毎日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/01/20261201k0000m310235000p/0c10.jpg?1",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「食べチョク」不正アクセス　退会者含む個人情報漏えい　生産者の口座情報なども",
+   "summary": "対象は現会員に加え、会員登録をせずに購入した人、退会した人、届け先の人、生産者、ふるさと納税の利用者も含む。人数は「精査中」で、確定次第公表する。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/01/2000003578/10013302/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] IIJのISP向けメールシステムに不正アクセス、最大13事業者のユーザー情報が流出か　IIJmioには影響なし",
+   "summary": "インターネットイニシアティブ（IIJ）は11月30日、「ISP向けMailSaaSソリューション」の構成サーバに不正アクセスがあったと発表した。最大13事業者のエンドユーザーにおけるメールアドレスとパスワードが最大30万9342件漏えいした",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news079.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_st52693_iijmail-01.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
+   "summary": "株式会社インターネットイニシアティブ（IIJ）は11月30日、一部のISP・ケーブルテレビ事業者に提供する「ISP向けMailSaaSソリューション」のサーバー1台が第三者による不正アクセスを受けたと発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2160549.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2160/549/1.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NHK文化センター、不正アクセスで受講者の氏名・住所など個人情報約121万人分漏えい、サイトは閉鎖中",
+   "summary": "NHK文化センターは11月29日、公式Xアカウントで個人情報漏えいについて情報を発表した。ウェブサイトは、記事公開時点では緊急メンテナンスのため閉鎖中。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2160435.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2160/435/01.png",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
