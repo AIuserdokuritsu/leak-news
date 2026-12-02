@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-03",
+ "groups": [
+  {
+   "title": "台湾との窓口機関「日本台湾交流協会」 個人情報約5万件漏えい",
+   "summary": "日本の台湾との窓口機関である日本台湾交流協会のホームページが外部から不正アクセスを受け、名前やパスポート番号など、およそ5万件の個人情報が漏えいしたことがわかりました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261202de85330",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85330/20261202de85330_E0000235808_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+   "summary": "医療機関の予約システムを手がける「メディカルノート」は、外部から不正アクセスを受け、病院を予約した人などの情報が漏えいしたと発表しました。\n\n漏えいしたのは予約者の氏名、連絡先、予約の内容などが1万2…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85164/20261202de85164_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+   "summary": "インターネットで印刷サービスを提供する「ラクスル」は、利用している外部のサービスが不正アクセスを受けた影響で、個人情報が漏えいした可能性があると発表しました。\n\n会社によりますと、企業の集客や広告宣伝…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85168/20261202de85168_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+   "summary": "生命保険会社の「富国生命」は、会社のシステムが不正アクセスを受け、保険の契約者の名前や住所、口座番号などが漏えいしたと発表しました。\n\n漏えいは最大で52万人分にのぼる可能性があるということです。\n\n…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85174/20261202de85174_E0000233186_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい",
+   "summary": "JR東日本の子会社の「ビューカード」は、会員サイトが外部から不正アクセスを受け、顧客の氏名、電話番号、住所などの個人情報、合わせて4838件が漏えいしたと発表しました。\n\nクレジットカード番号の漏えい…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261202de85157",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85157/20261202de85157_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "小林製薬 委託先で削除されなかった顧客情報が漏えい",
+   "summary": "小林製薬は、通信販売でキャンペーンの案内などを顧客に送る際に使っていた外部サービスが不正アクセスを受け、顧客番号と年齢、あわせて最大6万件の情報が漏えいしたと公表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261201de84710",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84710/20261201de84710_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "情報通信ネットワーク・登記簿図書館　顧客情報漏えいか",
+   "summary": "オンラインで不動産登記などの情報を提供している、「情報通信ネットワーク」は、不正アクセスを受け、連携している、「登記簿図書館」と呼ばれる別の会社のサービスも含め、顧客の情報、およそ28万件が漏えいした…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261201de84709",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84709/20261201de84709_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "京都銀行 1万人超個人情報漏えい",
+   "summary": "",
+   "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+   "source": "Yahoo!ニュース IT",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/0008d5c43789f428bfc64d903a49b2f178215e2c0b301889a5df18523253a5aa.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+   "summary": "秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003646/10013524/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+   "summary": "VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困っている」といった声が出ている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003639/10013499/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
+   "summary": "10月から導入していた富山赤十字病院は、患者48人分の氏名、生年月日、住所、電話番号、メールアドレス、問診内容や健康状態に関する入力情報などが漏えいしたおそれがあると公表している。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003619/10013445/2048",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
