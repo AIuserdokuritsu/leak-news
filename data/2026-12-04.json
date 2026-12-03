@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-04",
+ "groups": [
+  {
+   "title": "京都銀行 1万人超個人情報漏えい",
+   "summary": "",
+   "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+   "source": "Yahoo!ニュース IT",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/0008d5c43789f428bfc64d903a49b2f178215e2c0b301889a5df18523253a5aa.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
+   "summary": "再委託先であるアクルが提供する不正ログイン対策サービス「ASUKA Account Protection」に第三者が不正アクセスしたことが原因という。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003677/10013630/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
+   "summary": "アプリから接続するポイント残高照会用の顧客情報管理システムのサーバが不正アクセスを受けた。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003672/10013598/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
+   "summary": "オンラインチケット販売は1日夕から停止している。3日上映分のチケットは、劇場窓口と自動券売機で販売する。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003669/10013580/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
+   "summary": "26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "tokutei"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003658/10013577/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] 機密情報・個人情報の漏えいは約1.6倍　シャドーITのトラブル経験率をLINE WORKSが発表",
+   "summary": "業務連絡に私物端末や私用アカウントを使う社員は約3割だった。LINE WORKSの調査では、こうした利用者が機密情報などの漏えいを経験した割合は、会社支給の連絡手段の利用者の約1.6倍だった。IT部門が注目すべきは、この倍率を上回るトラブル",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/02/cover_news045.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「捜査の一環で当たり前に…」免許証“不正流用”10府県警でも【報道ステーション】(2026年12月3日)",
+   "summary": "神奈川県警で、市民から回収した期限切れ免許証を不正に流用していた問題。警察庁の調査で、神奈川以外にも10府県の警察で確認されたことが明らかになりました。ある現職警察官は「捜査の一環で当たり前にやってきた」と話しています。\n\n■警察トップ「重",
+   "link": "https://www.youtube.com/watch?v=BM4LnBt1fI4",
+   "source": "ANNnewsCH",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/BM4LnBt1fI4/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【朝ニュースライブ】最新ニュースと生活情報（12月4日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+   "summary": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひ",
+   "link": "https://www.youtube.com/watch?v=11m1gFD9bDM",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/11m1gFD9bDM/hqdefault.jpg",
+   "count": 1,
+   "others": [
+    {
+     "source": "日テレNEWS",
+     "link": "https://www.youtube.com/watch?v=Y_o1t8XtaJg"
+    }
+   ]
+  }
+ ]
+}

@@ -7,12 +7,12 @@
  {
   "name": "NHK 社会",
   "ok": true,
-  "items": 7
+  "items": 0
  },
  {
   "name": "朝日新聞",
   "ok": true,
-  "items": 1
+  "items": 0
  },
  {
   "name": "毎日新聞",
@@ -32,7 +32,7 @@
  {
   "name": "ITmedia",
   "ok": true,
-  "items": 3
+  "items": 5
  },
  {
   "name": "INTERNET Watch",
@@ -42,12 +42,12 @@
  {
   "name": "ANNnewsCH",
   "ok": true,
-  "items": 0
+  "items": 1
  },
  {
   "name": "日テレNEWS",
   "ok": true,
-  "items": 0
+  "items": 2
  },
  {
   "name": "TBS NEWS DIG",
