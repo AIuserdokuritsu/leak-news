@@ -2,113 +2,82 @@
  "date": "2026-12-04",
  "groups": [
   {
-   "title": "京都銀行 1万人超個人情報漏えい",
-   "summary": "",
-   "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
-   "source": "Yahoo!ニュース IT",
+   "title": "個人情報漏えい5億8000万件超に セキュリティー会社調査",
+   "summary": "2026年、不正アクセスで漏えいした可能性がある個人情報が、11月末まででのべ5億8000万件余りにのぼっていることがセキュリティー会社のまとめで分かりました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86256",
+   "source": "NHK 社会",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/0008d5c43789f428bfc64d903a49b2f178215e2c0b301889a5df18523253a5aa.jpg",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86256/20261204de86256_E0000241537_1_l.jpg",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] 不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
-   "summary": "再委託先であるアクルが提供する不正ログイン対策サービス「ASUKA Account Protection」に第三者が不正アクセスしたことが原因という。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
+   "title": "[ITmedia News] 楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+   "summary": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003677/10013630/2048",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003742/10013837/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] 「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-   "summary": "アプリから接続するポイント残高照会用の顧客情報管理システムのサーバが不正アクセスを受けた。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
+   "title": "[ITmedia News] 109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+   "summary": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003672/10013598/2048",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003741/10013836/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] 「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
-   "summary": "オンラインチケット販売は1日夕から停止している。3日上映分のチケットは、劇場窓口と自動券売機で販売する。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
+   "title": "[ITmedia News] 楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+   "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003669/10013580/2048",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003740/10012892/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
-   "summary": "26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
-   "source": "ITmedia",
-   "kind": "article",
-   "categories": [
-    "tokutei"
-   ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003658/10013577/2048",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "[ITmedia エンタープライズ] 機密情報・個人情報の漏えいは約1.6倍　シャドーITのトラブル経験率をLINE WORKSが発表",
-   "summary": "業務連絡に私物端末や私用アカウントを使う社員は約3割だった。LINE WORKSの調査では、こうした利用者が機密情報などの漏えいを経験した割合は、会社支給の連絡手段の利用者の約1.6倍だった。IT部門が注目すべきは、この倍率を上回るトラブル",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html",
+   "title": "[ITmedia News] NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+   "summary": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないとい",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/02/cover_news045.jpg",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003730/10013817/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "「捜査の一環で当たり前に…」免許証“不正流用”10府県警でも【報道ステーション】(2026年12月3日)",
-   "summary": "神奈川県警で、市民から回収した期限切れ免許証を不正に流用していた問題。警察庁の調査で、神奈川以外にも10府県の警察で確認されたことが明らかになりました。ある現職警察官は「捜査の一環で当たり前にやってきた」と話しています。\n\n■警察トップ「重",
-   "link": "https://www.youtube.com/watch?v=BM4LnBt1fI4",
-   "source": "ANNnewsCH",
-   "kind": "video",
+   "title": "情報漏えいトラブルなどに便乗し、「補償金の手続き」を装う手口に注意。携帯電話番号が奪われる事例も【「お金を受け取る話」は慎重に確認を！】",
+   "summary": "情報漏えいや不正アクセスなどのサイバーセキュリティ事案が多発していますが、詐欺師はそうしたトラブルに便乗したネット詐欺を仕掛けてきます。今回は、影響を受けたユーザーに対する「補償金の手続き」などを装った手口として今年確認された事例をいくつか",
+   "link": "https://internet.watch.impress.co.jp/docs/column/dlis/2160940.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://i3.ytimg.com/vi/BM4LnBt1fI4/hqdefault.jpg",
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2160/940/01b.jpg",
    "count": 1,
    "others": []
-  },
-  {
-   "title": "【朝ニュースライブ】最新ニュースと生活情報（12月4日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-   "summary": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひ",
-   "link": "https://www.youtube.com/watch?v=11m1gFD9bDM",
-   "source": "日テレNEWS",
-   "kind": "video",
-   "categories": [
-    "pii"
-   ],
-   "image": "https://i2.ytimg.com/vi/11m1gFD9bDM/hqdefault.jpg",
-   "count": 1,
-   "others": [
-    {
-     "source": "日テレNEWS",
-     "link": "https://www.youtube.com/watch?v=Y_o1t8XtaJg"
-    }
-   ]
   }
  ]
 }
