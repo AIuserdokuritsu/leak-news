@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-05",
+ "groups": [
+  {
+   "title": "情報漏えいトラブルなどに便乗し、「補償金の手続き」を装う手口に注意。携帯電話番号が奪われる事例も【「お金を受け取る話」は慎重に確認を！】",
+   "summary": "情報漏えいや不正アクセスなどのサイバーセキュリティ事案が多発していますが、詐欺師はそうしたトラブルに便乗したネット詐欺を仕掛けてきます。今回は、影響を受けたユーザーに対する「補償金の手続き」などを装った手口として今年確認された事例をいくつか",
+   "link": "https://internet.watch.impress.co.jp/docs/column/dlis/2160940.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2160/940/01b.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【朝ニュースライブ】最新ニュースと生活情報（12月5日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+   "summary": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひ",
+   "link": "https://www.youtube.com/watch?v=bPGhJ1YvN3Q",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/bPGhJ1YvN3Q/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "楽天証券 情報流出で顧客補償検討　補償額や対象など明らかにせず（2026年12月05日）",
+   "summary": "楽天証券は、不正アクセスにより個人情報が流出した問題で、顧客への補償を検討していると明らかにしました。\n\n楽天証券は、不正アクセスにより年収や金融資産など441万件の個人情報が流出した問題で、顧客の資産に被害が生じた場合は補償を真摯に検討す",
+   "link": "https://www.youtube.com/watch?v=D3d9o99xcm8",
+   "source": "FNNプライムオンライン",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i1.ytimg.com/vi/D3d9o99xcm8/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
