@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-08",
+ "groups": [
+  {
+   "title": "[ITmedia News] 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+   "summary": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003823/10014037/2048",
+   "count": 2,
+   "others": [
+    {
+     "source": "INTERNET Watch",
+     "link": "https://internet.watch.impress.co.jp/docs/news/2162830.html"
+    }
+   ]
+  },
+  {
+   "title": "闇サイト「楽天会員情報」流出か",
+   "summary": "",
+   "link": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
+   "source": "Yahoo!ニュース IT",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/0861c4342617026cfe762b9c2035c20dd24f2284fb8bf375a570e9bb9b70b16d.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か　Have I Been Pwnedが報告",
+   "summary": "情報漏えい確認サービス「Have I Been Pwned」は、DoorDashが公表したAI悪用のサイバー攻撃で流出したとされる約2億7390万件のメールアドレスをデータベースに追加したと発表した。流出情報の大半は氏名や連絡先などで、パス",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003809/10013996/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「109シネマズ」、不正アクセスにより12月9日まで休館。最大約170万件の会員情報など漏えいの可能性",
+   "summary": "株式会社東急レクリエーションは、同社が運営する「109シネマズ」の公式ウェブサイトに不正アクセスを受け、12月9日までの全劇場の休館などについて情報を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162511.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2162/511/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人情報漏えい",
+   "summary": "株式会社NTTデータは12月2日、株式会社京都銀行に提供する「ローンデジタルプラットフォーム」の個人ローン申込受付サイトが第三者による不正アクセスを受け、顧客の個人情報が外部に漏えいしたと発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162426.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2162/426/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "西武HD 286万人分情報漏えい 会員サイトに不正アクセス【モーサテ】",
+   "summary": "西武HDは西武鉄道やプリンスホテルなど西武グループで利用できる「西武プリンスクラブ」に不正アクセスがあり、会員のうち、およそ286万人の個人情報が漏えいしたと発表しました。流出したのは氏名や住所、メールアドレスなどでクレジットカード番号やロ",
+   "link": "https://www.youtube.com/watch?v=W9X7aBIECvo",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://i4.ytimg.com/vi/W9X7aBIECvo/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
