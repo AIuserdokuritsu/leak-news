@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-09",
+ "groups": [
+  {
+   "title": "「3COINS」パルグループのECサイト 約960万件の情報漏えい",
+   "summary": "雑貨店の「3COINS」などを全国に展開する大阪市の「パルグループホールディングス」は、運営するECサイトが不正アクセスを受け、会員の氏名や住所、生年月日などの個人情報、およそ960万件が漏えいしたと…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88390",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88390/20261208de88390_E0000253229_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
+   "summary": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003869/10014168/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
+   "summary": "対象期間は2008年から2026年で、ゲスト購入の顧客や退会済みの顧客も含む。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003853/10014131/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+   "summary": "氏名や住所、暗号化されたログインパスワード、クレジットカード番号の一部などが含まれる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003852/10014127/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] PASMOカードからAndroid端末への移行機能が一時停止　「SEIBU PRINCE CLUB」の個人情報漏えいで",
+   "summary": "西武ホールディングスなどは12月7日、会員サービス「SEIBU PRINCE CLUB」への不正アクセスにより約286万人の個人情報が外部へ漏えいしたと発表した。漏えい対象にPASMO番号が含まれていたことから、パスモはPASMOカードから",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news091.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/08/cover_news091.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "3COINSなどの運営元の通販サイト「PAL CLOSET」に不正アクセス、会員情報約960万件が流出",
+   "summary": "株式会社パルは12月8日、同社が運営する通販サイト「PAL CLOSET」のシステムが不正アクセスを受け、会員の個人情報約960万件が「外部へ流出したものと判断しております」と発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162830.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2162/830/01.png",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
