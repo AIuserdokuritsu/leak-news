@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-10",
+ "groups": [
+  {
+   "title": "国民民主党 不正アクセス受け最大900人余の個人情報漏えいか",
+   "summary": "国民民主党は、党のウェブサイトが不正アクセスを受け、党員など最大で900人余りの氏名や住所といった個人情報が漏えいした可能性があると明らかにしました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261209de89032",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de89032/20261209de89032_E0000003801_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【まとめてわかる】相次ぐ個人情報流出　いま何が起きている？",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB9342TVB9ULFA015M.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261009003873_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本サッカー協会　個人情報漏洩のおそれ　対象250万件、顔写真も",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVDB05S9VDBUTQP004M.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261210001138_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい",
+   "summary": "Gakken IDのポータルサイトが脆弱性を突いた不正アクセスを受け、個人情報の一部が外部へ漏えいした。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003926/10014365/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか　「ウマ娘」などは停止続く",
+   "summary": "MMDSの他、同社が管理するサーバも影響を受けており、Cygamesの「ウマ娘 プリティーダービー」などが調査のため停止している。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003913/10014314/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ヤマダ、リフォーム顧客情報最大約100万件漏えいか　氏名や住所、図面、見積もりなど",
+   "summary": "持ち出された可能性があるのは、氏名、住所、電話番号、メールアドレス、リフォーム見積データ、写真、図面などリフォーム見積作成資料。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003889/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003889/10014221/2048",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
