@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-11",
+ "groups": [
+  {
+   "title": "【詳細】楽天証券 資産情報漏えい対象に1人2000円相当支払い",
+   "summary": "不正アクセスによって顧客の資産情報などが漏えいした楽天証券は、11日、問題発覚後、初めて記者会見を開きました。楠雄治社長は陳謝した上で、個人情報に加え資産情報が漏えいしたおよそ271万件を対象に1人あ…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90108",
+   "source": "NHK 主要",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90108/20261211de90108_E0000265817_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
+   "summary": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003954/10014471/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
+   "summary": "一部の顧客のWebサイトに不正なプログラムが設置され、サーバの管理者権限を取得されたことで、顧客情報を含むデータが外部に持ち出されたことが判明した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003945/10014437/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ　開発パートナー向けゲートウェイから侵入",
+   "summary": "攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制限を回避して開発環境に侵入していた。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003942/10014427/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 楽天証券も「KARTE」経由で漏えい　顧客情報最大156万8000件",
+   "summary": "11月に発表した自社サーバへの不正アクセスによる漏えいと異なり、他社のサービス経由で漏えいした事案だ。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003941/10014419/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 全銀協、12万人分の個人情報漏えいの恐れ　一部借り入れ情報も　「タイムズカー」漏えいの申告者にも影響か",
+   "summary": "漏えいの対象となった申し込み時期（9月14日以降）は、タイムズカー漏えい被害者が申告した時期と重なっている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003937/10014403/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia ビジネスオンライン] 「データを持たない選択」は広がるのか？　企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
+   "summary": "個人情報漏えいリスクが高まる中、あえて情報を持たないという選択肢も広がるのだろうか。同志社大学ビジネススクールの高広伯彦教授に聞いた。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/11/news012.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/business/articles/2612/11/cover_news012.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia ビジネスオンライン] 【専門家に聞く】個人情報の危機　「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
+   "summary": "マーケティング部門は自社が取り扱うデータをどう見直していくべきなのか。個人情報漏えいの発表が相次ぐ今、生活者には不安の声が広がっている。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/11/news011.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/business/articles/2612/11/cover_news011.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "全国銀行協会の本人申告・本人開示システムに不正アクセス、約12万4000人の個人情報が漏えいした可能性　約8000人は借入情報なども対象",
+   "summary": "一般社団法人全国銀行協会（全銀協）は12月10日、全国銀行個人信用情報センター（個信センター）の「インターネット本人申告・本人開示システム」が不正アクセスを受け、利用者約12万4000人の個人情報の一部が外部に漏えいした可能性があると発表し",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2163944.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2163/944/1.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【ライブ】楽天証券会見 資産情報漏えいの顧客に対し見舞金2000円  \"不正アクセス\"ついて楠社長らが説明【LIVE】(2026年12月11日) ANN/テレ朝",
+   "summary": "午後4時から楽天証券の楠雄治社長らが情報漏洩について会見で説明します。その模様をライブで配信します。　\n\n不正アクセスで顧客の年収などの個人情報およそ441万件が漏洩（ろうえい）した問題について、楽天証券が被害の補償を検討すると発表しました",
+   "link": "https://www.youtube.com/watch?v=iTPdhASO8S0",
+   "source": "ANNnewsCH",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/iTPdhASO8S0/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【全国銀行協会】システムに不正アクセス  12万人以上の個人情報漏えいか",
+   "summary": "全国銀行協会は、不正アクセスによる個人情報漏えいの可能性を発表しました。\n(2026年12月11日放送「news every.」より)\n\nこの動画の記事を読む＞\nhttps://news.ntv.co.jp/category/economy",
+   "link": "https://www.youtube.com/watch?v=asfS1qsRwfc",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/asfS1qsRwfc/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【楽天証券】不正アクセスで情報漏えい  顧客に2000円相当でお詫び",
+   "summary": "楽天証券は、先月発表した、不正アクセスによる顧客情報の漏えいについて、およそ1か月がたった11日、会見を開き謝罪しました。\n(2026年12月11日放送「news every.」より)\n\nこの動画の記事を読む＞\nhttps://news.n",
+   "link": "https://www.youtube.com/watch?v=f2pTozuZa28",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/f2pTozuZa28/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【午後4時～ライブ】楽天証券 楠雄治社長ら会見　個人情報漏えいについて説明（2026年12月11日 LIVE配信）｜TBS NEWS DIG",
+   "summary": "楽天証券をめぐっては、これまでに個人情報の流出が明らかとなっています。\n11月17日に氏名や住所、電話番号などの情報約441万件と、約1198万口座分のログインIDなどが漏えいしたことを発表。\nさらに、今日、これとは別に外部委託先サービス「",
+   "link": "https://www.youtube.com/watch?v=NASX79Kslco",
+   "source": "TBS NEWS DIG",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/NASX79Kslco/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【LIVE】楽天証券が会見 約441万件の個人情報漏えい＋外部サービス経由で最大156万件流出も判明 原因・対応・ユーザー補償は？楠雄治社長らが出席",
+   "summary": "楽天証券が12月11日（金）午後4時より、お客様情報の漏えいに関するお詫びと説明のための記者会見を開催します。会見の模様をライブ配信でお伝えします。\n\n■ 登壇者\n・楠 雄治（楽天証券 代表取締役社長）\n・石井 智晶（楽天証券 常務執行役員",
+   "link": "https://www.youtube.com/watch?v=1JIm5h2Qkcg",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/1JIm5h2Qkcg/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "楽天証券社長「心よりおわび」 1人2000円相当支払い  顧客情報流出で会見",
+   "summary": "楽天証券は11月発生した不正アクセスによる情報流出に関して先ほど、記者会見を開き、資産などの情報が漏えいした271万件の顧客に2000円相当のお詫びをすると発表しました。\n楽天証券 楠社長「皆様には多大なるご心痛と、ご不安を与えてしまいまし",
+   "link": "https://www.youtube.com/watch?v=liIBrtaOyLI",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i1.ytimg.com/vi/liIBrtaOyLI/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
