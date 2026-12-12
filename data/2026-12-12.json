@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-12",
+ "groups": [
+  {
+   "title": "国税庁HPに不正アクセス ネット公売参加者の個人情報漏えい",
+   "summary": "国税庁は、ホームページへの不正アクセスで、インターネット公売の参加者のメールアドレスなど、およそ230件の個人情報が漏えいしたことを明らかにしました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90485",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90485/20261211de90485_E0000268416_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "総務省 統計データ利用申請システムで個人情報漏えい",
+   "summary": "総務省は11日、政府の統計調査のデータを研究などに利用する際に申請を受け付けるシステムが不正アクセスを受け、利用者およそ2200人のアカウントの情報が漏えいしたと発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90463",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90463/20261211de90463_E0000268411_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "不正アクセス 全銀協「重く受け止め 責任もって取り組む」",
+   "summary": "全国銀行協会が運営するシステムが不正アクセスを受け、ローンの借入額などの情報を含む個人情報が漏えいしたおそれがある問題で、協会の幹部は、11日、会見を開き、「重く受け止め、原因究明や再発防止などに責任…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261211de90439",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90439/20261211de90439_E0000267787_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia ビジネスオンライン] なぜ楽天証券は「2000円相当」の支払いを決めたのか？　資産情報など271万件漏えいの代償",
+   "summary": "不正アクセスを受け楽天証券の顧客情報の漏洩（ろうえい）が相次いだ問題で、同社の楠雄治社長は12月11日、東京都内で行った会見で、資産情報などが漏洩した271万件について、おわびとして2000円の現金相当を支払うことを明らかにした。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/11/news093.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/business/articles/2612/11/cover_news093.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] “お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと",
+   "summary": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003977/10014536/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
+   "summary": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003954/10014471/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
+   "summary": "一部の顧客のWebサイトに不正なプログラムが設置され、サーバの管理者権限を取得されたことで、顧客情報を含むデータが外部に持ち出されたことが判明した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003945/10014437/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "全国銀行協会の本人申告・本人開示システムに不正アクセス、約12万4000人の個人情報が漏えいした可能性　約8000人は借入情報なども対象",
+   "summary": "一般社団法人全国銀行協会（全銀協）は12月10日、全国銀行個人信用情報センター（個信センター）の「インターネット本人申告・本人開示システム」が不正アクセスを受け、利用者約12万4000人の個人情報の一部が外部に漏えいした可能性があると発表し",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2163944.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2163/944/1.png",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
