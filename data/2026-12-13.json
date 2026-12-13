@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-13",
+ "groups": [
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "全日空が会員サービス一時停止　不正アクセスで予防措置",
+   "summary": "運航への影響は出ていないということです。全日空は、システムへの不正アクセスの試みを検知したことから、被害を防ぐ予防的措置として、会員向けサービス「ANAマイレージクラブ」の利用を一時停止したと発表しました。会員情報の保護を最優先するためだと",
+   "link": "https://www.youtube.com/watch?v=8qZ9UTaNrtc",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i1.ytimg.com/vi/8qZ9UTaNrtc/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
