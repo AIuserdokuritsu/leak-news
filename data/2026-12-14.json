@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-14",
+ "groups": [
+  {
+   "title": "[ITmedia Mobile] ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出　外部連携システムが標的に",
+   "summary": "ヨドバシカメラは12月14日、管理システムへの不正アクセスにより顧客のメールアドレス1043万2119件が外部に流出したと発表した。外部サービスとの連携システムが標的となり、11月18日から12月6日にかけて情報が持ち出された。同社はメール",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/cover_news073.jpg",
+   "count": 2,
+   "others": [
+    {
+     "source": "ITmedia",
+     "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/"
+    },
+    {
+     "source": "INTERNET Watch",
+     "link": "https://internet.watch.impress.co.jp/docs/news/2164597.html"
+    }
+   ]
+  },
+  {
+   "title": "[ITmedia News] Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
+   "summary": "ウォンテッドリーは12月14日、求人マッチングサイト「Wantedly」への不正アクセスの第2報を公表した。ユーザーの氏名や勤務先のほか、採用管理システムを使う企業の担当者の情報も流出したとしている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000004016/10014684/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] ANAへの不正アクセスで、会員サービス一時停止　ANA Payや特典航空券も一部利用不可",
+   "summary": "全日本空輸は一部システムで不正アクセスの試みを確認し、会員向けサービスを一時停止した。会員情報保護の予防的措置としてマイページや特典航空券などの利用を制限する。Webサイトやアプリではログアウト状態で航空券の予約やオンラインチェックインがで",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news066.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/cover_news066.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった　「パスワード平文流出」の原因公表",
+   "summary": "直接の原因は、社内システムのみで利用することを想定した、会員情報を返却するAPIが、誤ってインターネットから利用できる状態だったこと。第三者がこれを悪用してAPIに大量の問い合わせを行い、約2252万件の情報が取得されたという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003993/10014606/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 国税庁サイトが3日ぶり再開　「不審な通信」で一時停止、「電子入札システム」は停止続く",
+   "summary": "「電子入札システム」からは一部の個人情報が漏えいしたとの報道。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003984/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003984/10014562/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ウォンテッドリー、不正アクセスを受け全サービス停止。約5500件のユーザー氏名などの情報流出確認",
+   "summary": "【記事追記：12時30分】",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2164410.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2164/410/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "多発する企業への不正アクセス、だが約6割は自社の対策が不十分と感じる～トビラシステムズ調査",
+   "summary": "トビラシステムズ株式会社は12月10日、企業への不正アクセスによる個人情報漏えいが多発している状況を受け、企業における従業員向けのセキュリティ教育や対策の実態について調査の結果を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2164259.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2164/259/01a.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった　情報流出件数は2251万9986件",
+   "summary": "ソースネクスト株式会社は12月11日、10月に発生した不正アクセスについて調査が完了したとして、最終報となる情報を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2164335.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2164/335/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【楽天証券】情報漏えい問題めぐり集団提訴へ  9万7000人以上が登録",
+   "summary": "楽天証券で不正アクセスにより個人情報が漏えいした問題をめぐり、都内の弁護士が、会社などを集団提訴する方針を固めたことを明らかにしました。\n(2026年12月14日放送「news every.」より)\n\nこの動画の記事を読む＞\nhttps:/",
+   "link": "https://www.youtube.com/watch?v=fEYlQehqMss",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/fEYlQehqMss/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "楽天証券を集団提訴へ　来年2月　不正アクセスで顧客情報流出めぐり",
+   "summary": "不正アクセスにより楽天証券の顧客情報が流出した問題で、集団訴訟を呼びかけていた弁護士が、会社側に賠償を求め、提訴する方針を明らかにしました。提訴は、被害顧客を原告に口座契約上の安全管理義務に違反したなどとして楽天証券のほか、楠社長ら幹部を相",
+   "link": "https://www.youtube.com/watch?v=d6ghiNsaQjk",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i1.ytimg.com/vi/d6ghiNsaQjk/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
