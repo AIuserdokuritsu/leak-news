@@ -2,12 +2,12 @@
  {
   "name": "NHK 主要",
   "ok": true,
-  "items": 0
+  "items": 1
  },
  {
   "name": "NHK 社会",
   "ok": true,
-  "items": 1
+  "items": 2
  },
  {
   "name": "朝日新聞",
@@ -37,12 +37,12 @@
  {
   "name": "INTERNET Watch",
   "ok": true,
-  "items": 1
+  "items": 0
  },
  {
   "name": "ANNnewsCH",
   "ok": true,
-  "items": 1
+  "items": 0
  },
  {
   "name": "日テレNEWS",

@@ -2,6 +2,32 @@
  "date": "2026-12-16",
  "groups": [
   {
+   "title": "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上",
+   "summary": "運転免許証の画像など個人情報が外部に漏えいした「タイムズカー」を運営するパーク24の西川社長は、オンラインの説明会で陳謝したうえで、来年2月に相談窓口を設置し、必要に応じて弁護士による支援や個別の補償…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+   "source": "NHK 主要",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92395/20261216de92395_E0000282259_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "トレンドマイクロで個人情報が漏えい ぜい弱性悪用の攻撃",
+   "summary": "セキュリティー会社の「トレンドマイクロ」は不正アクセスを受けて、販売代理店などが利用するサイトに登録していた利用者の一部の個人情報が漏えいしたと15日、発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92601/20261216de92601_E0000280858_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
    "title": "バローHD 従業員らの個人情報のべ14万件余漏えい",
    "summary": "東海地方を中心にスーパーなどを展開する「バローホールディングス」は、不正アクセスを受け、グループ企業の従業員や退職者の個人情報、のべ14万件余りが外部に漏えいしたと発表しました。",
    "link": "https://news.web.nhk/newsweb/na/nd-20261215de92079",
@@ -15,81 +41,54 @@
    "others": []
   },
   {
-   "title": "[ITmedia Mobile] 個人情報漏えいの「タイムズカー」、再発防止策を発表　2027年2月に専用相談窓口を設置、実害補償も表明",
-   "summary": "パーク24は2026年12月15日、タイムズカーWebシステムへの不正アクセスによる個人情報漏えい事案について、再発防止策およびガバナンス強化策（第7報）を公表した。CISOの新設や多層的なリスク管理体制の構築、経営体制の変更方針などを3つ",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news084.html",
+   "title": "[ITmedia エンタープライズ] トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける",
+   "summary": "トレンドマイクロのパートナー向けWebサイトから、利用者の氏名やログイン用パスワードが漏えいした。原因はMicrosoft製品の脆弱性を悪用した攻撃だ。発表当日、同社の副社長はイベントの場で何を語ったのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news084.jpg",
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news086.jpg",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia エンタープライズ] 楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に",
-   "summary": "楽天証券の顧客情報漏えいを巡り、会社だけでなくIT担当役員個人も被告とする集団訴訟の準備が進んでいる。参加登録は1カ月足らずで9万7000件を超えた。請求額は1人当たり最大11万円だ。「テスト環境に本番データを置いていた」ことは、どこまで過",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
+   "title": "[ITmedia News] 漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
+   "summary": "ノートンライフロックは12月15日、メディア向けセミナーを開き、漏えいした個人情報や企業の内部文書がダークウェブで出回る実態を、米国から来日した専門家のライブデモで示した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/14/cover_news069.jpg",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004069/10014862/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] ジャストシステム直販サイトに不正アクセス　最大148万件の会員情報が閲覧可能な状態に",
-   "summary": "不正アクセスの原因など詳細は明らかにしていない。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/",
+   "title": "[ITmedia News] SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
+   "summary": "流出したファイル名には、コロプラの従業員の氏名など146件が含まれていた。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004024/10014734/2048",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004065/10014850/2048",
    "count": 1,
    "others": []
   },
   {
-   "title": "[ITmedia News] 「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい　「7月のセキュリティテストで発見されなかった不備」突かれ",
-   "summary": "システムのプログラムの不備を悪用された。システムは「充分なセキュリティ対策」を施しており、7月には詳細なセキュリティテストをしていたが、その際、今回悪用された不備は発見されなかったという。",
-   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+   "title": "[ITmedia News] コーセー、顧客の氏名や肌年齢など漏えい　オンラインカウンセリングサービスに不正アクセス",
+   "summary": "利用者の氏名やメールアドレス、肌解析に使った画像や肌年齢などが漏えいした。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/",
    "source": "ITmedia",
    "kind": "article",
    "categories": [
     "pii"
    ],
-   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004023/10014730/2048",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "ヨドバシカメラ、顧客のメールアドレス約1043万件が流出。外部サービスとの連携に使用するシステムに不正アクセス",
-   "summary": "株式会社ヨドバシカメラは12月14日、外部サービスとの連携に使用しているシステムに不正アクセスを受け、顧客のメールアドレスの一部が流出したとして、情報を発表した。",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2164597.html",
-   "source": "INTERNET Watch",
-   "kind": "article",
-   "categories": [
-    "pii"
-   ],
-   "image": "https://internet.watch.impress.co.jp/img/iw/list/2164/597/01.png",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "コーセーに不正アクセス　顔写真3644件漏えい　肌年齢などの解析結果も(2026年12月15日)",
-   "summary": "化粧品大手のコーセーは、オンラインカウンセリングサービスへの不正アクセスによって利用者の顔写真3600件余りが漏洩（ろうえい）したと発表しました。\n\n　コーセーによりますと、オンラインで肌の悩みなどを相談ができる「コスメデコルテ　パーソナル",
-   "link": "https://www.youtube.com/watch?v=B0jINK5xrjE",
-   "source": "ANNnewsCH",
-   "kind": "video",
-   "categories": [
-    "pii",
-    "card"
-   ],
-   "image": "https://i3.ytimg.com/vi/B0jINK5xrjE/hqdefault.jpg",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004063/10014841/2048",
    "count": 1,
    "others": []
   }
