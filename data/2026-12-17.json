@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-17",
+ "groups": [
+  {
+   "title": "トレンドマイクロで個人情報が漏えい ぜい弱性公表直後に攻撃",
+   "summary": "セキュリティー会社の「トレンドマイクロ」は不正アクセスを受けて、販売代理店などが利用するサイトに登録していた利用者の一部の個人情報が漏えいしたと15日、発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92601/20261216de92601_E0000280858_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] 情報漏えい多発でECサイトの「退会手続き」は増えたのか　32社のデータで検証",
+   "summary": "不正アクセスによる個人情報漏えいの公表が2026年10月に急増した。ECサイト32社で退会手続きページを訪れた人の数はどう変化したのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news022.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/17/cover_news022.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける",
+   "summary": "トレンドマイクロのパートナー向けWebサイトから、利用者の氏名やログイン用パスワードが漏えいした。原因はMicrosoft製品の脆弱性を悪用した攻撃だ。発表当日、同社の副社長はイベントの場で何を語ったのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/16/cover_news086.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "りそな銀行 マンション管理組合などへの提供サービスに不正アクセス　4000以上の情報漏えいか（2026年12月17日）",
+   "summary": "りそな銀行はマンションの管理組合などに提供しているサービスが第三者による不正アクセスを受け、情報漏えいした可能性があることを発表しました。\n\n漏えいした可能性があるのは4000以上の管理組合の担当者の氏名や電話番号のほかに、支払先の金融機関",
+   "link": "https://www.youtube.com/watch?v=GV_rZCnbd2Y",
+   "source": "FNNプライムオンライン",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i4.ytimg.com/vi/GV_rZCnbd2Y/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「タイムズカー」を運営するパーク24に行政指導　顧客に3000円相当の見舞金（2026年12月17日）",
+   "summary": "個人情報保護委員会は、情報漏えい問題の責任を取り社長が辞任することを発表したパーク24などに対して、行政指導を行ったことを発表しました。\n\n個人情報保護委員会によりますと、カーシェアリングサービス「タイムズカー」を運営するパーク24は、20",
+   "link": "https://www.youtube.com/watch?v=XDdHtuiAdKo",
+   "source": "FNNプライムオンライン",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i1.ytimg.com/vi/XDdHtuiAdKo/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
