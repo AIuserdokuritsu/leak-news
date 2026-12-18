@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-18",
+ "groups": [
+  {
+   "title": "[ITmedia News] コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+   "summary": "対象は、2003年7月24日から2026年12月16日までの顧客情報と配送情報。PCゲームや追加ダウンロードコンテンツ用のデジタルコードの一部（販売済み含む）も漏えいした可能性がある。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004169/10015200/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+   "summary": "ソニー銀行は12月17日、Webサイトへの不正アクセスで、顧客121人分の氏名や住所、口座番号などが漏えいしたと発表した。同行は該当機能の修正を終えており、今回の件に起因する不正取引は確認していない。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004153/10015124/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
+   "summary": "日本ピザハットは12月16日、オンライン注文サービスに関連するシステムへの不正アクセスで、顧客データ407万4382件が漏えいしたと発表した。追加調査でカード番号の下4桁と有効期限の漏えいも確認した。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004131/10015064/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導",
+   "summary": "個人情報保護委員会（PPC）は12月16日、パーク24株式会社とその子会社のタイムズモビリティ株式会社に対して個人情報の保護に関する法律第147条に基づく指導を行ったと発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2165577.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2165/577/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "パーク24 行政指導は「受け入れ困難」 個人情報の漏えいめぐり【モーサテ】",
+   "summary": "パーク24は、カーシェアサービス「タイムズカー」での不正アクセスによる個人情報の漏えいをめぐって、個人情報保護委員会が公表した行政指導を「そのまま受け入れることは困難」と発表しました。パーク24は、問題が発覚した後、安全管理措置の内容や再発",
+   "link": "https://www.youtube.com/watch?v=A54l_rC_gdE",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/A54l_rC_gdE/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
