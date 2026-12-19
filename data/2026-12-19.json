@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-19",
+ "groups": [
+  {
+   "title": "[ITmedia News] メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
+   "summary": "メルカリは、グループ3社のサービス利用状況を管理する社内システムから、顧客情報が流出した可能性があると発表した。APIの設定不備が原因で、対象には顧客7216人分の氏名や住所、電話番号などが含まれる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004193/10015272/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] JR東日本の「JRE ID」が少なくとも約1.3万人分流出　ネット予約「えきねっと」経由で",
+   "summary": "JR東日本のWeb IDサービス「JRE ID」において、少なくとも約1.3万人分のID（メールアドレスまたは任意の文字列）が漏えいしたことが判明した。えきねっとに対する不正アクセスが原因と",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news102.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news102.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "１週間ニュースまとめ 【2026年12月14日～18日】日銀 政策金利1.5％へ今年3回目の利上げ／ゼレンスキー氏「大統領から退く」／エヌビディア対中出荷停止／楽天証券を集団提訴へ ほか",
+   "summary": "▼今週話題の関連動画▼\n「魔の1月」に要注意？新年早々のリスクと対策【モーサテわからん】\nhttps://youtu.be/sw1rjpmLskM?utm_source=youtube&utm_medium=video&utm_campai",
+   "link": "https://www.youtube.com/watch?v=kVjr7609by8",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i4.ytimg.com/vi/kVjr7609by8/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
