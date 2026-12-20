@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-20",
+ "groups": [
+  {
+   "title": "[ITmedia News] 1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+   "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004207/10015345/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
+   "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004205/10015334/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレカ番号や銀行口座番号、パスポート番号も",
+   "summary": "氏名や電話番号、メアドの他、銀行口座番号582件、クレジットカード番号547件、パスポート番号169件、VISAプリペイド番号1212件が漏えいしたという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004204/10015331/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性　インプレス、山と渓谷社、リットーミュージックの会員サービスが影響",
+   "summary": "株式会社インプレスホールディングスは12月18日、自社が管理する会員管理サーバーが不正アクセスを受け、個人情報が漏えいした可能性があるとして、情報を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2166312.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2166/312/01.png",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
