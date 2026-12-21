@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-21",
+ "groups": [
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ファミマのネットプリントから印刷情報36万件漏えいか　アプリ関連サーバに不正アクセス",
+   "summary": "アプリは登録不要・匿名で利用でき、氏名や住所などの個人情報は取得・保持していないが、印刷データにこれらの情報が含まれている可能性がある。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004202/10015322/2048",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
