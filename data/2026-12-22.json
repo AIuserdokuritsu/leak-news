@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-22",
+ "groups": [
+  {
+   "title": "[ITmedia News] ファンケルのECサイトにまた不正アクセス　67万人の個人情報閲覧される",
+   "summary": "10月にも不正アクセスによる大規模な会員情報漏えいがあったが、今回も前回も、不正アクセスを受けた経路など詳細は開示していない。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004266/10015530/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 三井住友信託銀行で最大約377万件の顧客情報漏えいか　振込先の口座番号やキャッシュカードの暗証番号も",
+   "summary": "三井住友信託銀行は、関連システムへの不正アクセスにより、最大約377万件の顧客情報が漏えいした可能性があると発表した。対象には振込先口座番号やキャッシュカードの暗証番号850件も含まれる。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004263/10015521/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] 損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+   "summary": "損害保険ジャパンは12月21日、外部委託先のアンケートシステムが受けた不正アクセスで、合わせて最大約2757万件の顧客情報などが漏えいした可能性があると発表した。自由記述欄を含むデータも最大96万件あり、回答の一部は健康に関する情報を含む可",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004258/10015484/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] JR東の通販サイト「JRE MALL」、最大約15万人分の会員情報漏えい　購入商品や配送先も",
+   "summary": "JR東日本は12月21日、ECサイト「JRE MALL」が不正アクセスを受け、最大15万268人分の会員情報が漏えいしたと発表した。被害拡大を防ぐため一部サービスを止めており、再開時期は未定としている。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004252/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004252/10015471/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "マイナポータルに不正アクセス　古川デジタル大臣「調査進める」(2026年12月22日)",
+   "summary": "古川デジタル大臣は行政手続きのオンライン窓口である「マイナポータル」が不正アクセスを受け、一部のサービスを停止していると明らかにしました。\n\n古川デジタル大臣\n「不正アクセスの原因及び影響範囲等について、引き続き詳細な調査を進めるとともに、",
+   "link": "https://www.youtube.com/watch?v=-L8P_AD2DAQ",
+   "source": "ANNnewsCH",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i2.ytimg.com/vi/-L8P_AD2DAQ/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
