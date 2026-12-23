@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-23",
+ "groups": [
+  {
+   "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい",
+   "summary": "NHKのインターネットサービス「NHK ONE」のアカウントシステムに21日夜から不正なアクセスがあり、1800件余りのアカウントでメールアドレスなどの個人情報が漏えいしました。NHKでは不正な操作が…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95967/20261222de95967_E0000116196_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "年末年始は“システム一時停止も選択肢”IPAが注意呼びかけ",
+   "summary": "不正アクセスによる個人情報の漏えいが相次いでいることを受けて、独立行政法人のIPA＝情報処理推進機構は、年末年始の長期休みの期間中、使用しないシステムを一時停止するなど、事前の対策を徹底するように注意…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95677/20261222de95677_E0000300474_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
+   "summary": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004320/10015708/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
+   "summary": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004318/10015704/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] マイナポータルに不正アクセス　自治体への電子申請など一部停止　デジタル相が明らかに",
+   "summary": "古川俊治デジタル大臣は12月22日、マイナポータル関連システムへの不正アクセスを明らかにした。19日から引っ越しなどの電子申請ができない状態が続いており、デジタル庁は個人情報への影響などを調査している。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004286/10015597/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "マイナポータルに不正アクセス　サービス一部停止で影響大　困る利用者　見通し立たず【もっと知りたい！】【グッド！モーニング】(2026年12月23日)",
+   "summary": "マイナンバーを使ってオンラインで行政手続きができるマイナポータルが不正アクセスを受け、一部サービスを停止しました。復旧の見通しは立っていません。\n\n（「グッド！モーニング」2026年12月23日放送分より）\n\n■個人情報漏洩の可能性は調査中",
+   "link": "https://www.youtube.com/watch?v=ucrl8DQOe7E",
+   "source": "ANNnewsCH",
+   "kind": "video",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://i2.ytimg.com/vi/ucrl8DQOe7E/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【今朝の最新ニュース7本】通勤・通学中にいち早くきょうの最新ニュースをお届け！ NNN NEWS ZIP！(2026年12月23日)",
+   "summary": "0:00 オープニング\n0:19 ウクライナ製ミサイルで攻撃…ロシアへの攻撃で初成功　ゼレンスキー大統領が発表\n1:24 定数削減法案、参院で審議入り　23日に会期末迫る中…成立は\n2:28 「NHK ONE」利用者の個人情報1871件漏え",
+   "link": "https://www.youtube.com/watch?v=r5Quhi4AeDs",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i3.ytimg.com/vi/r5Quhi4AeDs/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
