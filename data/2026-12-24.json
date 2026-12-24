@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-24",
+ "groups": [
+  {
+   "title": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
+   "summary": "競輪を統括するJKAは基幹システムに外部から不正アクセスが確認されたとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96621",
+   "source": "NHK 主要",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96621/20261224de96621_E0000307976_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "競輪サーバーに不正アクセス　会員情報漏洩か、8会場の全レース中止",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVDS0CHQVDSUTIL005M.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261224001057_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "競輪、24日のレース中止　不正アクセスで会員情報流出か",
+   "summary": "",
+   "link": "https://mainichi.jp/articles/20261224/k00/00m/040/039000c",
+   "source": "毎日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/24/20261224k0000m040043000p/0c10.jpg?2",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+   "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004366/10015858/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] ケンタッキー、最大1745万人分の会員情報流出か　外部データ分析サービスに不正アクセス",
+   "summary": "KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004360/10015834/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia ビジネスオンライン] ケンタッキー、最大1745万人分の情報流出か？　「SaaSリスク」が浮き彫りに",
+   "summary": "日本ケンタッキー・フライド・チキン（KFC）は12月23日、利用する外部事業者のクラウド型データ分析サービスが不正アクセスを受け、最大約1745万人分の顧客情報などが流出した可能性があると発表した。クレジットカード番号は保持していないものの",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/23/news082.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://image.itmedia.co.jp/business/articles/2612/23/cover_news082.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "サードウェーブ「ドスパラ」、不正アクセスにより約728万件の個人情報流出の可能性",
+   "summary": "株式会社サードウェーブは12月23日、同社のシステムが不正アクセスを受け、顧客の個人情報の一部が流出した可能性があるとして、「ドスパラ」のウェブサイトで情報を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167534.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/534/01.png",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "インプレス、不正アクセスに関して続報。「Watch+」「インプレスID」にも影響",
+   "summary": "株式会社インプレスは12月23日、不正アクセスによる個人情報漏えいの可能性について、第二報を発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167414.html",
+   "source": "INTERNET Watch",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/414/01.png",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
