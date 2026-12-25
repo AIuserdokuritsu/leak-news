@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-25",
+ "groups": [
+  {
+   "title": "日本旅行の子会社 パスポート番号など約2万人情報漏えいか",
+   "summary": "日本旅行の子会社、「日本旅行コーポレートソリューションズ」は、利用している外部のシステム会社が不正アクセスを受け、およそ2万人の個人情報が漏えいしたおそれがあると発表しました。\n\n漏れたおそれがあるの…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261224de96746",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96746/20261224de96746_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
