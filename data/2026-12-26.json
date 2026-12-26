@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-26",
+ "groups": [
+  {
+   "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
+   "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+   "source": "NHK 主要",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97443/20261225de97443_E0000315339_1_l.jpg",
+   "count": 3,
+   "others": [
+    {
+     "source": "ITmedia",
+     "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/"
+    },
+    {
+     "source": "INTERNET Watch",
+     "link": "https://internet.watch.impress.co.jp/docs/news/2168096.html"
+    }
+   ]
+  },
+  {
+   "title": "東京ガスグループ会社 約65万件の個人情報漏えいの可能性",
+   "summary": "東京ガスのグループ会社の「東京ガスファシリティサービス」は、利用していた外部のクラウドサービスが不正アクセスを受け、およそ65万5000件の個人情報が漏えいした可能性があると発表しました。\n\nこの会社…",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97845",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97845/20261225de97845_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "サービス付き高齢者向け住宅の団体 6万2000人情報漏えい",
+   "summary": "国土交通省は、サービス付き高齢者向け住宅の団体、「高齢者住宅協会」のシステムが不正アクセスを受け、6万2000人あまりの個人情報が漏えいしたと発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261225de97566",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97566/20261225de97566_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+   "summary": "",
+   "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
+   "source": "朝日新聞",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgopt.asahi.com/ogp/AS20261016001078_comm.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "マイナンバー 約9千人分漏えいか",
+   "summary": "",
+   "link": "https://news.yahoo.co.jp/pickup/6607582?source=rss",
+   "source": "Yahoo!ニュース IT",
+   "kind": "article",
+   "categories": [
+    "tokutei"
+   ],
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/d6f93d7d2005129524f97e09d6f74ef471a3da83480ca2b070baab3d14e8b54d.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia Mobile] セカンドストリートで5万4059件のクレカ情報が漏えい　再発行費用は会社負担、お見舞い金も用意へ",
+   "summary": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "card"
+   ],
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news105.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] マイナポータル関連システムに不正アクセス、約30万人分漏えいか　中断した申請データなど",
+   "summary": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news090.jpg",
+   "count": 1,
+   "others": [
+    {
+     "source": "ITmedia",
+     "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html"
+    }
+   ]
+  },
+  {
+   "title": "[ITmedia PC USER] 「じゃんぱら」のサーバに業務委託先を経由した不正アクセス　約78万人分の個人情報などが漏えい",
+   "summary": "じゃんぱらが、業務委託先を経由して不正アクセスを受けた結果、78万673件（重複を控除）の情報漏えい被害に遭った。本件を受けて、12月15日付で会員サイトへのログインパスワードは全て無効化されている。",
+   "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news101.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news101.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+   "summary": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004391/10015939/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
+   "summary": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004408/10016006/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+   "summary": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004406/10015991/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【政治ライブ】来年度予算案を閣議決定  一般会計総額は過去最大の151兆円超え ──政治ニュースまとめ （日テレNEWS LIVE）",
+   "summary": "◇政治に関するニュースについてまとめました\n\n【ラインアップ】\n・高市首相、報道写真展を鑑賞 今年1年を振り返る 「来年がいい年でありますよう」\n・小泉防衛相“あざと集団暴行結びつかず” 3通の報告メールめぐり野党追及に釈明 “私的訓練”で",
+   "link": "https://www.youtube.com/watch?v=Z8BkYUHCYDs",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://i3.ytimg.com/vi/Z8BkYUHCYDs/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【昼ニュースライブ】最新ニュースと生活情報（12月26日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+   "summary": "◇スマートフォンアプリ「日テレNEWS NNN」\nhttps://news.ntv.co.jp/static/app/lp.html\n24時間365日のニュース配信はもちろん、新しく報道番組へ参加する機能を実装しています。上記リンクからぜひ",
+   "link": "https://www.youtube.com/watch?v=le8K-gdqEj4",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://i1.ytimg.com/vi/le8K-gdqEj4/hqdefault.jpg",
+   "count": 1,
+   "others": [
+    {
+     "source": "日テレNEWS",
+     "link": "https://www.youtube.com/watch?v=bcX_ye3sc5M"
+    },
+    {
+     "source": "日テレNEWS",
+     "link": "https://www.youtube.com/watch?v=PUmSwgXNiIM"
+    }
+   ]
+  },
+  {
+   "title": "１週間ニュースまとめ 【2026年12月21～25日】 ロシアとウクライナ クリスマス停戦/スペースX  ロケットを完全回収/日本版DOGE 過去最高の約3.5兆円を国庫に返納 ほか",
+   "summary": "▼今週話題の関連動画▼\nまた戦争は起きるのか～2027年からの国際政治【後藤達也と豊島晋作のテレ東ワールドポリティクス】\nhttps://txbiz.tv-tokyo.co.jp/world/vod/post_354480?utm_sour",
+   "link": "https://www.youtube.com/watch?v=Wa9sCiNKBVk",
+   "source": "テレ東BIZ",
+   "kind": "video",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://i4.ytimg.com/vi/Wa9sCiNKBVk/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
