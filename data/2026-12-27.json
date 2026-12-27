@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-27",
+ "groups": [
+  {
+   "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
+   "summary": "旅行会社向けに予約などのシステムを提供する「USAEL」は、不正アクセスを受けて旅行を予約した人などの個人情報およそ235万件が漏えいしたおそれがあると発表しました。",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
+   "source": "NHK 社会",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98257/20261226de98257_E0000147912_1_l.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia エンタープライズ] 情報流出が相次いでも中小企業の6割は対策「変化なし」　小規模ほど顕著に",
+   "summary": "2026年は上場企業の個人情報漏えい事故が過去最多を更新した。大企業の情報流出が相次いで報じられる中、中小企業は自社の対策を見直したのか。経営者1038人への調査から、対策への自己評価と実際の取り組みとの差が明らかになった。その中身とは。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news073.html",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news073.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【政治ライブ】自民と維新、厳しい国会運営続くか　今週閉会の臨時国会…与党は綱渡りの連続　参院“少数与党”「野党の声に耳を…」 ──政治ニュースまとめ （日テレNEWS LIVE）",
+   "summary": "◇政治に関するニュースについてまとめました\n\n【ラインアップ】\n・来年度予算案の総額、過去最大151兆7000億円程度の見通し 新設の「強く豊かな日本」投資枠は7兆9000億円程度に 25日に閣議決定の方針\n・旧安倍派の会合に議員60人以上",
+   "link": "https://www.youtube.com/watch?v=NQJqxB0Pla0",
+   "source": "日テレNEWS",
+   "kind": "video",
+   "categories": [
+    "pii",
+    "tokutei"
+   ],
+   "image": "https://i3.ytimg.com/vi/NQJqxB0Pla0/hqdefault.jpg",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
