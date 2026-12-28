@@ -7,12 +7,12 @@
  {
   "name": "NHK 社会",
   "ok": true,
-  "items": 1
+  "items": 0
  },
  {
   "name": "朝日新聞",
   "ok": true,
-  "items": 0
+  "items": 2
  },
  {
   "name": "毎日新聞",
@@ -27,12 +27,12 @@
  {
   "name": "Yahoo!ニュース IT",
   "ok": true,
-  "items": 0
+  "items": 1
  },
  {
   "name": "ITmedia",
   "ok": true,
-  "items": 1
+  "items": 4
  },
  {
   "name": "INTERNET Watch",
