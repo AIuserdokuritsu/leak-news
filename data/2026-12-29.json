@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-29",
+ "groups": [
+  {
+   "title": "政府 資料や個人情報6万件流出か",
+   "summary": "",
+   "link": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+   "source": "Yahoo!ニュース IT",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/015c52821318d2fad8cb9853926d1a0730c8ce3891df9a1dbe4abb7280546e5f.jpg",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
+   "summary": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "card"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004466/10016159/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+   "summary": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004453/10016122/2048",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "[ITmedia News] イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス",
+   "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+   "source": "ITmedia",
+   "kind": "article",
+   "categories": [
+    "pii"
+   ],
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004451/10016115/2048",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
