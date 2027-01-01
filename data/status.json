@@ -1,13 +1,13 @@
 [
  {
   "name": "NHK 主要",
-  "ok": true,
-  "items": 0
+  "ok": false,
+  "error": "HTTP Error 403: Forbidden"
  },
  {
   "name": "NHK 社会",
-  "ok": true,
-  "items": 0
+  "ok": false,
+  "error": "HTTP Error 403: Forbidden"
  },
  {
   "name": "朝日新聞",
@@ -56,8 +56,8 @@
  },
  {
   "name": "テレ東BIZ",
-  "ok": false,
-  "error": "HTTP Error 503: Service Unavailable"
+  "ok": true,
+  "items": 0
  },
  {
   "name": "FNNプライムオンライン",
